@@ -1,0 +1,5 @@
+data/
+_to_delete/
+__pycache__/
+bird_cam/
+*.eim
